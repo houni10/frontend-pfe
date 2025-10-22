@@ -54,7 +54,7 @@ export default function Dashboard() {
     const connectToFlask = async () => {
       try {
         const { io } = await import("socket.io-client")
-        const socket = io("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net/", {
+        const socket = io("https://backend-pfe-6xux.onrender.com", {
           transports: ["websocket", "polling"]
         })
 
@@ -118,7 +118,7 @@ export default function Dashboard() {
 
   const fetchStats = async () => {
     try {
-      const response = await fetch("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net//api/stats")
+      const response = await fetch("https://backend-pfe-6xux.onrender.com/api/stats")
       const data = await response.json()
       
       // S'assurer que toutes les valeurs numériques sont bien des nombres
@@ -142,7 +142,7 @@ export default function Dashboard() {
 
   const fetchInspections = async () => {
     try {
-      const response = await fetch("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net//api/inspections")
+      const response = await fetch("https://backend-pfe-6xux.onrender.com/api/inspections")
       const data = await response.json()
       setInspections(data.inspections || [])
       setIsConnected(true)

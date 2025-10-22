@@ -22,7 +22,7 @@ Desktop App (PyQt6) ➜ Flask Backend ➜ Next.js Dashboard
 cd "c:/Users/henir/Downloads/pcb-inspector-dashboard (1)"
 python flask_backend_fixed.py
 ```
-✅ **Vérification:** https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net/ - doit afficher l'API info
+✅ **Vérification:** https://backend-pfe-6xux.onrender.com - doit afficher l'API info
 
 ### 3. **Démarrer le Dashboard Next.js**
 ```bash
@@ -78,7 +78,7 @@ socket.emit("stats-update", {data: stats})
 
 ### **URLs importantes:**
 - **Dashboard:** http://localhost:3000
-- **API Flask:** https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net/
+- **API Flask:** https://backend-pfe-6xux.onrender.com
 - **PhpMyAdmin:** http://localhost/phpmyadmin
 
 ## 🖥️ Application Desktop
@@ -115,7 +115,7 @@ port = 5000
 ### **App Desktop (pcba_autosend_fixed.py)**
 ```python
 # URL Backend Flask
-self.backend = BackendConnection("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net/")
+self.backend = BackendConnection("https://backend-pfe-6xux.onrender.com")
 
 # Chemins des modèles YOLO (à adapter)
 defect_model_path = "C:\\...\\best2.pt"
@@ -125,10 +125,10 @@ microbe_model_path = "C:\\...\\best111.pt"
 ### **Dashboard Next.js**
 ```javascript
 // Connexion Socket.IO à Flask
-const socket = io("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net/")
+const socket = io("https://backend-pfe-6xux.onrender.com")
 
 // API Calls vers Flask
-fetch("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net//api/inspections")
+fetch("https://backend-pfe-6xux.onrender.com/api/inspections")
 ```
 
 ## 📋 Base de Données MySQL

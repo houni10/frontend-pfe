@@ -100,8 +100,8 @@ export async function POST(request: Request) {
     
     // Récupérer les données d'inspection pour générer le rapport
     try {
-      const inspectionsResponse = await fetch("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net//api/inspections")
-      const statsResponse = await fetch("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net//api/stats")
+      const inspectionsResponse = await fetch("https://backend-pfe-6xux.onrender.com/api/inspections")
+      const statsResponse = await fetch("https://backend-pfe-6xux.onrender.com/api/stats")
       
       let inspections = []
       let stats = null

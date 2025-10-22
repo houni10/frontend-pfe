@@ -130,7 +130,7 @@ class LoginWindow(QWidget):
             self.password_input.clear()
 
 class BackendConnection:
-    def __init__(self, base_url="https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net/"):
+    def __init__(self, base_url="https://backend-pfe-6xux.onrender.com"):
         self.base_url = base_url
         self.session = requests.Session()
         self.session.timeout = 10
@@ -397,7 +397,7 @@ class DefectDetectionApp(QWidget):
             sys.exit(1)
         
         # Initialisation de la connexion backend Flask
-        self.backend = BackendConnection("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net/")
+        self.backend = BackendConnection("https://backend-pfe-6xux.onrender.com")
         
         # Configuration utilisateur
         self.operator_name = "Opérateur Desktop"

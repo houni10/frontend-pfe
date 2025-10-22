@@ -30,8 +30,8 @@ async function getAIResponse(message: string): Promise<string> {
   try {
     // Récupérer les données réelles depuis Flask
     const [statsResponse, inspectionsResponse] = await Promise.all([
-      fetch("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net//api/stats"),
-      fetch("https://pcb-avg3g4cvhwbha2aw.spaincentral-01.azurewebsites.net//api/inspections")
+      fetch("https://backend-pfe-6xux.onrender.com/api/stats"),
+      fetch("https://backend-pfe-6xux.onrender.com/api/inspections")
     ])
     
     let stats = null
